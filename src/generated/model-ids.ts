@@ -188,7 +188,6 @@ export const MODEL_IDS = [
   "mistralai/voxtral-small-24b-2507",
   "moondream/moondream3-preview-20261013",
   "moondream/moondream3.1-9b-a2b-20261013",
-  "moonshotai/kimi-k2",
   "moonshotai/kimi-k2-0905",
   "moonshotai/kimi-k2.5-0127",
   "moonshotai/kimi-k2.6-20260420",
