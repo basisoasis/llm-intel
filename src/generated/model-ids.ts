@@ -210,7 +210,6 @@ export const MODEL_IDS = [
   "nvidia/nemotron-3-super-120b-a12b-20230311",
   "nvidia/nemotron-3-ultra-550b-a55b-20260604",
   "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-  "nvidia/nemotron-3.5-content-safety-20260604",
   "nvidia/nemotron-3.5-lightning-20260807",
   "nvidia/nemotron-3.5-lightning-20260807",
   "nvidia/nemotron-3.5-super-vl-20261015",

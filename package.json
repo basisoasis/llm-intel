@@ -1,6 +1,6 @@
 {
   "name": "@basisoasis/llm-intel",
-  "version": "1.0.111",
+  "version": "1.0.112",
   "description": "Source model capabilities and pricing from OpenRouter for cost-aware development without hardcoded data tables",
   "license": "MIT",
   "keywords": [
