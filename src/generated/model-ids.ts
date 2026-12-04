@@ -402,6 +402,7 @@ export const MODEL_IDS = [
   "thinkingmachines/inkling-20260715",
   "thinkingmachines/inkling-small-20260730",
   "thinkingmachines/inkling-small-20260730",
+  "tngtech/deepseek-r1t2-chimera",
   "typesafe/jev-router",
   "undi95/remm-slerp-l2-13b",
   "upstage/solar-mini-4-5-20261125",
