@@ -1,487 +1,197 @@
 # Changelog
 
-## v1.0.114 — 2026-12-03
+## v1.0.114 — 2026-12-04
 
 ### Added
 
-- **DeepSeek: DeepSeek Flash Latest (TEE)** (`~deepseek/deepseek-flash-latest:tee`)
-- **DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)** (`deepseek/deepseek-v4.1-flash-1017:tee`)
-- **MiniMax: MiniMax M4** (`minimax/minimax-m4`)
-- **Particle AI: Particle-1 (free)** (`particle-ai/particle-1:free`)
-- **Recursive: Flint 1.1 (free)** (`recursive/flint-v1.1:free`)
-- **Recursive: Flint Latest (free)** (`~recursive/flint-latest:free`)
-- **Z.ai: GLM 5.3 Flash (TEE)** (`z-ai/glm-5.3-flash:tee`)
-- **Z.ai: GLM Flash Latest (TEE)** (`~z-ai/glm-flash-latest:tee`)
-
-### Removed
-
-- **Recursive: Flint (free)** (`recursive/flint-v1.0:free`)
-- **StepFun: Step 5 Preview** (`stepfun/step-5-preview`)
 - **TNG: DeepSeek R1T2 Chimera** (`tngtech/deepseek-r1t2-chimera`)
-- **Upstage: Solar Mini 4** (`upstage/solar-mini4`)
 
 ### Updated
 
-- `~anthropic/claude-fable-latest` — changed: alias_target, is_open_weight
-- `~anthropic/claude-haiku-latest` — changed: alias_target, is_open_weight
-- `~anthropic/claude-opus-latest` — changed: alias_target, is_open_weight
-- `~anthropic/claude-sonnet-latest` — changed: alias_target, is_open_weight
-- `~deepseek/deepseek-flash-latest` — changed: alias_target, is_open_weight, supported_parameters
-- `~deepseek/deepseek-pro-latest` — changed: alias_target, is_open_weight, pricing
-- `~deepseek/deepseek-v4-flash-latest` — changed: alias_target, is_open_weight, pricing
-- `~google/gemini-carbon-latest` — changed: alias_target, is_open_weight
-- `~google/gemini-flash-latest` — changed: alias_target, is_open_weight
-- `~google/gemini-hydrogen-latest` — changed: alias_target, is_open_weight
-- `~google/gemini-neon-latest` — changed: alias_target, is_open_weight
-- `~google/gemini-pro-latest` — changed: alias_target, is_open_weight
-- `~moonshotai/kimi-latest` — changed: alias_target, is_open_weight
-- `~moonshotai/kimi-pro-latest` — changed: alias_target, is_open_weight
-- `~openai/gpt-astra-latest` — changed: alias_target, is_open_weight, pricing
-- `~openai/gpt-luna-latest` — changed: alias_target, is_open_weight, pricing
-- `~openai/gpt-mini-latest` — changed: alias_target, is_open_weight, pricing
-- `~openai/gpt-sol-latest` — changed: alias_target, is_open_weight, pricing
-- `~openai/gpt-terra-latest` — changed: alias_target, is_open_weight, pricing
-- `~unbiased/pareto-latest` — changed: is_open_weight
-- `~x-ai/grok-latest` — changed: alias_target, is_open_weight, pricing
-- `~z-ai/glm-flash-latest` — changed: alias_target, is_open_weight
-- `~z-ai/glm-latest` — changed: alias_target, is_open_weight, pricing
-- `aion-labs/aion-2.0` — changed: is_open_weight
-- `aion-labs/aion-3.0` — changed: is_open_weight
-- `aion-labs/aion-3.0-mini` — changed: is_open_weight
-- `aion-labs/aion-3.5` — changed: is_open_weight
-- `aion-labs/aion-3.5-mini` — changed: is_open_weight
-- `aion-labs/aion-rp-llama-3.1-8b` — changed: is_open_weight
-- `amazon/ergo-1.0` — changed: is_open_weight, pricing, benchmarks
-- `amazon/nova-2-lite-v1` — changed: is_open_weight
-- `amazon/nova-lite-v1` — changed: is_open_weight
-- `amazon/nova-micro-v1` — changed: is_open_weight
-- `amazon/nova-premier-v1` — changed: is_open_weight, benchmarks
-- `amazon/nova-pro-v1` — changed: is_open_weight
-- `anthracite-org/magnum-v4-72b` — changed: is_open_weight
-- `anthropic/claude-fable-5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-fable-5:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-fable-5.1` — changed: is_open_weight, benchmarks
-- `anthropic/claude-fable-5.1:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-fable-5.2` — changed: is_open_weight, benchmarks
-- `anthropic/claude-fable-5.2:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-haiku-4.5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-haiku-4.5:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-haiku-5.5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-haiku-5.5:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-4.1` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-4.1:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-4.5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-4.5:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-4.6` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-4.6:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-4.7` — changed: is_open_weight
-- `anthropic/claude-opus-4.7:batch` — changed: is_open_weight
-- `anthropic/claude-opus-4.8` — changed: is_open_weight, top_provider, benchmarks
-- `anthropic/claude-opus-4.8:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-5:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-5.5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-opus-5.5:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-sonnet-4.5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-sonnet-4.6` — changed: is_open_weight, benchmarks
-- `anthropic/claude-sonnet-4.6:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-sonnet-5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-sonnet-5:batch` — changed: is_open_weight, benchmarks
-- `anthropic/claude-sonnet-5.5` — changed: is_open_weight, benchmarks
-- `anthropic/claude-sonnet-5.5:batch` — changed: is_open_weight, benchmarks
-- `baidu/ernie-5.5-flash-preview:free` — changed: is_open_weight
-- `baidu/ernie-light-dt-1.0-intl` — changed: is_open_weight
-- `bytedance-seed/seed-2-1-turbo` — changed: is_open_weight
-- `bytedance-seed/seed-2.0-lite` — changed: is_open_weight
-- `bytedance-seed/seed-2.0-mini` — changed: is_open_weight
-- `bytedance/ui-tars-1.5-7b` — changed: is_open_weight
-- `cognitivecomputations/dolphin-mistral-24b-venice-edition` — changed: is_open_weight
-- `cohere/command-a` — changed: is_open_weight
-- `cohere/command-a-plus` — changed: is_open_weight
-- `cohere/command-r-08-2024` — changed: is_open_weight
-- `cohere/command-r-plus-08-2024` — changed: is_open_weight
-- `cohere/command-r7b-12-2024` — changed: is_open_weight
-- `deepseek/deepseek-chat` — changed: is_open_weight, benchmarks
-- `deepseek/deepseek-chat-v3-0324` — changed: is_open_weight, supported_parameters
-- `deepseek/deepseek-chat-v3.1` — changed: is_open_weight, benchmarks
-- `deepseek/deepseek-r1-0528` — changed: is_open_weight, benchmarks
-- `deepseek/deepseek-v3.1-terminus` — changed: is_open_weight, benchmarks
-- `deepseek/deepseek-v3.2` — changed: is_open_weight, benchmarks
-- `deepseek/deepseek-v3.2-exp` — changed: is_open_weight, benchmarks
-- `deepseek/deepseek-v4-flash` — changed: is_open_weight, pricing, top_provider, benchmarks
-- `deepseek/deepseek-v4-flash-0731` — changed: is_open_weight, pricing, top_provider, benchmarks
-- `deepseek/deepseek-v4-flash-0731:batch` — changed: is_open_weight, benchmarks
-- `deepseek/deepseek-v4-flash-vision-exp` — changed: is_open_weight
-- `deepseek/deepseek-v4-pro` — changed: is_open_weight, pricing, supported_parameters, benchmarks
-- `deepseek/deepseek-v4-pro-0813` — changed: is_open_weight, pricing, top_provider
-- `deepseek/deepseek-v4.1-flash` — changed: is_open_weight, pricing
-- `deepseek/deepseek-v4.1-flash-1017` — changed: is_open_weight, supported_parameters, benchmarks
-- `deepseek/deepseek-v4.1-flash-1017:batch` — changed: is_open_weight, supported_parameters, benchmarks
-- `deepseek/deepseek-v4.1-flash:batch` — changed: is_open_weight
-- `elorian/glimpse` — changed: is_open_weight
-- `fireworks/ember-1` — changed: is_open_weight
-- `google/gemini-2.5-flash-image` — changed: is_open_weight
-- `google/gemini-2.5-flash-lite` — changed: is_open_weight, benchmarks
-- `google/gemini-2.5-pro-preview` — changed: is_open_weight
-- `google/gemini-3-flash-preview` — changed: is_open_weight, benchmarks
-- `google/gemini-3-flash-preview:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-3-pro-image` — changed: is_open_weight
-- `google/gemini-3-pro-image-preview` — changed: is_open_weight
-- `google/gemini-3.1-flash-image` — changed: is_open_weight
-- `google/gemini-3.1-flash-image-preview` — changed: is_open_weight
-- `google/gemini-3.1-flash-lite` — changed: is_open_weight
-- `google/gemini-3.1-flash-lite-image` — changed: is_open_weight
-- `google/gemini-3.1-flash-lite-preview` — changed: is_open_weight, benchmarks
-- `google/gemini-3.1-flash-lite:batch` — changed: is_open_weight
-- `google/gemini-3.1-pro-preview` — changed: is_open_weight, benchmarks
-- `google/gemini-3.1-pro-preview-customtools` — changed: is_open_weight
-- `google/gemini-3.1-pro-preview:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-3.5-flash` — changed: is_open_weight, benchmarks
-- `google/gemini-3.5-flash-lite` — changed: is_open_weight
-- `google/gemini-3.5-flash-lite:batch` — changed: is_open_weight
-- `google/gemini-3.5-flash:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-3.6-flash` — changed: is_open_weight, benchmarks
-- `google/gemini-3.6-flash:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-3.7-flash` — changed: is_open_weight, benchmarks
-- `google/gemini-3.7-flash:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-3.8-flash` — changed: is_open_weight, benchmarks
-- `google/gemini-3.8-flash:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-4-argon` — changed: is_open_weight, benchmarks
-- `google/gemini-4-argon:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-4-carbon` — changed: is_open_weight, benchmarks
-- `google/gemini-4-carbon:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-4-hydrogen` — changed: is_open_weight, benchmarks
-- `google/gemini-4-hydrogen:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-4-neon` — changed: is_open_weight, benchmarks
-- `google/gemini-4-neon:batch` — changed: is_open_weight, benchmarks
-- `google/gemini-nano-banana-2.1` — changed: is_open_weight
-- `google/gemini-omni-1.1-flash` — changed: is_open_weight
-- `google/gemini-omni-1.2-flash` — changed: is_open_weight
-- `google/gemma-2-27b-it` — changed: is_open_weight
-- `google/gemma-3-12b-it` — changed: is_open_weight, benchmarks
-- `google/gemma-3-27b-it` — changed: is_open_weight, benchmarks
-- `google/gemma-3-4b-it` — changed: is_open_weight, benchmarks
-- `google/gemma-4-26b-a4b-it` — changed: is_open_weight
-- `google/gemma-4-26b-a4b-it:free` — changed: is_open_weight
-- `google/gemma-4-31b-it` — changed: is_open_weight
-- `google/gemma-4-31b-it:free` — changed: is_open_weight
-- `google/lyria-3-clip-preview` — changed: is_open_weight
-- `google/lyria-3-pro-preview` — changed: is_open_weight
-- `gryphe/mythomax-l2-13b` — changed: is_open_weight
-- `ibm-granite/granite-4.2-8b` — changed: is_open_weight, supported_parameters
-- `inclusionai/ling-3.0-flash` — changed: is_open_weight
-- `inclusionai/ling-3.0-flash-vl` — changed: is_open_weight
-- `inclusionai/ling-3.1-flash` — changed: is_open_weight
-- `inclusionai/ling-3.2-air` — changed: is_open_weight
-- `inclusionai/lingsante-3.1-air-vl` — changed: is_open_weight
-- `inference-net/schematron-v2-small` — changed: is_open_weight
-- `inference-net/schematron-v2-turbo` — changed: is_open_weight
-- `kt/midm-k-3.0-pro` — changed: is_open_weight
-- `liquid/lfm-2.5-24b-a2b` — changed: is_open_weight
-- `liquid/lfm-3-1.7b` — changed: is_open_weight
-- `liquid/lfm-3-1.7b:free` — changed: is_open_weight
-- `mancer/weaver` — changed: is_open_weight
-- `meta-llama/llama-3.1-70b-instruct` — changed: is_open_weight
-- `meta-llama/llama-3.1-8b-instruct` — changed: is_open_weight, benchmarks
-- `meta-llama/llama-3.2-3b-instruct` — changed: is_open_weight
-- `meta-llama/llama-3.3-70b-instruct` — changed: is_open_weight, benchmarks
-- `meta-llama/llama-4-maverick` — changed: is_open_weight, benchmarks
-- `meta-llama/llama-4-scout` — changed: is_open_weight, benchmarks
-- `meta-llama/llama-guard-4-12b` — changed: is_open_weight
-- `meta/muse-ember` — changed: is_open_weight, pricing, benchmarks
-- `meta/muse-glimmer-30b` — changed: is_open_weight, benchmarks
-- `meta/muse-glimmer-30b:batch` — changed: is_open_weight, benchmarks
-- `meta/muse-spark-1.1` — changed: is_open_weight, benchmarks
-- `meta/muse-spark-1.2` — changed: is_open_weight, benchmarks
-- `meta/muse-spark-1.2-contributor` — changed: is_open_weight
-- `meta/muse-spark-1.3` — changed: is_open_weight, pricing, benchmarks
-- `meta/muse-spark-1.3-contributor` — changed: is_open_weight
-- `meta/muse-spark-open` — changed: is_open_weight, benchmarks
-- `meta/muse-wonder` — changed: is_open_weight, pricing, benchmarks
-- `microsoft/phi-4` — changed: is_open_weight
-- `minimax/minimax-m2.5` — changed: is_open_weight, benchmarks
-- `minimax/minimax-m2.7` — changed: is_open_weight, benchmarks
-- `minimax/minimax-m3` — changed: is_open_weight, benchmarks
-- `minimax/minimax-m3:batch` — changed: is_open_weight, benchmarks
-- `minimax/minimax-m3.1-flash` — changed: is_open_weight
-- `mistralai/codestral-2508` — changed: is_open_weight, benchmarks
-- `mistralai/codestral-2508:batch` — changed: is_open_weight, benchmarks
-- `mistralai/devstral-2512` — changed: is_open_weight, benchmarks
-- `mistralai/ministral-14b-2512` — changed: is_open_weight, benchmarks
-- `mistralai/ministral-3b-2512` — changed: is_open_weight, benchmarks
-- `mistralai/ministral-8b-2512` — changed: is_open_weight, benchmarks
-- `mistralai/ministral-8b-2512:batch` — changed: is_open_weight, benchmarks
-- `mistralai/mistral-large` — changed: is_open_weight
-- `mistralai/mistral-large-2407` — changed: is_open_weight
-- `mistralai/mistral-large-2512` — changed: is_open_weight, benchmarks
-- `mistralai/mistral-large-2512:batch` — changed: is_open_weight, benchmarks
-- `mistralai/mistral-large-4-0` — changed: is_open_weight, benchmarks
-- `mistralai/mistral-medium-3-5` — changed: is_open_weight
-- `mistralai/mistral-medium-3-5:batch` — changed: is_open_weight, expiration_date
-- `mistralai/mistral-nemo` — changed: is_open_weight
-- `mistralai/mistral-saba` — changed: is_open_weight
-- `mistralai/mistral-small-24b-instruct-2501` — changed: is_open_weight
-- `mistralai/mistral-small-2603` — changed: is_open_weight
-- `mistralai/mistral-small-2603:batch` — changed: is_open_weight
-- `mistralai/mistral-small-3.1-24b-instruct` — changed: is_open_weight
-- `mistralai/mistral-small-3.2-24b-instruct` — changed: is_open_weight, benchmarks
-- `mistralai/mixtral-8x22b-instruct` — changed: is_open_weight
-- `mistralai/pixtral-large-2502` — changed: is_open_weight
-- `mistralai/voxtral-small-24b-2507` — changed: is_open_weight
-- `moonshotai/kimi-k2.5` — changed: is_open_weight, pricing, top_provider, benchmarks
-- `moonshotai/kimi-k2.6` — changed: is_open_weight, benchmarks
-- `moonshotai/kimi-k2.7-code` — changed: is_open_weight, benchmarks
-- `moonshotai/kimi-k3` — changed: is_open_weight, benchmarks
-- `moonshotai/kimi-k3:batch` — changed: is_open_weight, benchmarks
-- `moonshotai/kimi-k3.1-pro` — changed: is_open_weight, benchmarks
-- `moonshotai/kimi-k3.1-pro:batch` — changed: is_open_weight, benchmarks
-- `morph/morph-v3-fast` — changed: is_open_weight
-- `morph/morph-v3-fast:batch` — changed: is_open_weight
-- `morph/morph-v3-large` — changed: is_open_weight
-- `morph/morph-v3-large:batch` — changed: is_open_weight
-- `motif-technologies/motif-3` — changed: is_open_weight
-- `nousresearch/hermes-4-405b` — changed: is_open_weight
-- `nvidia/nemotron-3-nano-30b-a3b` — changed: is_open_weight, benchmarks
-- `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` — changed: is_open_weight
-- `nvidia/nemotron-3-super-120b-a12b` — changed: is_open_weight
-- `nvidia/nemotron-3-ultra-550b-a55b` — changed: is_open_weight, benchmarks
-- `nvidia/nemotron-3-ultra-550b-a55b:free` — changed: is_open_weight, benchmarks
-- `nvidia/nemotron-3.5-lightning` — changed: is_open_weight, pricing, top_provider
-- `nvidia/nemotron-3.5-lightning:free` — changed: is_open_weight
-- `nvidia/nemotron-3.5-super-vl` — changed: is_open_weight, benchmarks
-- `nvidia/nemotron-3.5-super-vl:free` — changed: is_open_weight, benchmarks
-- `nvidia/switchyard` — changed: is_open_weight
-- `openai/gpt-3.5-turbo-0613` — changed: is_open_weight
-- `openai/gpt-3.5-turbo-16k` — changed: is_open_weight
-- `openai/gpt-4` — changed: is_open_weight
-- `openai/gpt-4.1` — changed: is_open_weight, benchmarks
-- `openai/gpt-4.1-mini` — changed: is_open_weight, benchmarks
-- `openai/gpt-4.1-mini:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-4.1-nano` — changed: is_open_weight, pricing, benchmarks
-- `openai/gpt-4.1:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-4o` — changed: is_open_weight, benchmarks
-- `openai/gpt-4o-2024-05-13` — changed: is_open_weight
-- `openai/gpt-4o-2024-08-06` — changed: is_open_weight
-- `openai/gpt-4o-2024-11-20` — changed: is_open_weight
-- `openai/gpt-4o-mini` — changed: is_open_weight
-- `openai/gpt-4o-mini-2024-07-18` — changed: is_open_weight
-- `openai/gpt-4o-mini:batch` — changed: is_open_weight, pricing
-- `openai/gpt-4o:batch` — changed: is_open_weight, pricing, benchmarks
-- `openai/gpt-5` — changed: is_open_weight, benchmarks
-- `openai/gpt-5-image` — changed: is_open_weight
-- `openai/gpt-5-mini` — changed: is_open_weight, benchmarks
-- `openai/gpt-5-mini:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5-nano` — changed: is_open_weight, benchmarks
-- `openai/gpt-5-nano:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5-pro` — changed: is_open_weight
-- `openai/gpt-5-pro:batch` — changed: is_open_weight
-- `openai/gpt-5:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.1` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.1-codex` — changed: is_open_weight, pricing, benchmarks
-- `openai/gpt-5.1-codex-max` — changed: is_open_weight, pricing
-- `openai/gpt-5.1-codex-mini` — changed: is_open_weight, pricing, benchmarks
-- `openai/gpt-5.1:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.2` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.2-chat` — changed: is_open_weight, pricing
-- `openai/gpt-5.2-codex` — changed: is_open_weight, pricing, benchmarks
-- `openai/gpt-5.2-pro` — changed: is_open_weight
-- `openai/gpt-5.2-pro:batch` — changed: is_open_weight
-- `openai/gpt-5.2:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.3-codex` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.4` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.4-image-2` — changed: is_open_weight
-- `openai/gpt-5.4-mini` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.4-mini:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.4-nano` — changed: is_open_weight
-- `openai/gpt-5.4-nano:batch` — changed: is_open_weight
-- `openai/gpt-5.4-pro` — changed: is_open_weight
-- `openai/gpt-5.4-pro:batch` — changed: is_open_weight
-- `openai/gpt-5.4:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.5` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.5-pro` — changed: is_open_weight
-- `openai/gpt-5.5-pro:batch` — changed: is_open_weight
-- `openai/gpt-5.5:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-5.6-luna` — changed: is_open_weight
-- `openai/gpt-5.6-luna-pro` — changed: is_open_weight
-- `openai/gpt-5.6-luna-pro:batch` — changed: is_open_weight
-- `openai/gpt-5.6-luna:batch` — changed: is_open_weight
-- `openai/gpt-5.6-sol` — changed: is_open_weight
-- `openai/gpt-5.6-sol-pro` — changed: is_open_weight
-- `openai/gpt-5.6-sol-pro:batch` — changed: is_open_weight
-- `openai/gpt-5.6-sol:batch` — changed: is_open_weight
-- `openai/gpt-5.6-terra` — changed: is_open_weight
-- `openai/gpt-5.6-terra-pro` — changed: is_open_weight
-- `openai/gpt-5.6-terra-pro:batch` — changed: is_open_weight
-- `openai/gpt-5.6-terra:batch` — changed: is_open_weight
-- `openai/gpt-6-astra` — changed: is_open_weight
-- `openai/gpt-6-astra-pro` — changed: is_open_weight
-- `openai/gpt-6-astra-pro:batch` — changed: is_open_weight
-- `openai/gpt-6-astra:batch` — changed: is_open_weight
-- `openai/gpt-6-luna` — changed: is_open_weight
-- `openai/gpt-6-luna-pro` — changed: is_open_weight
-- `openai/gpt-6-luna-pro:batch` — changed: is_open_weight
-- `openai/gpt-6-luna:batch` — changed: is_open_weight
-- `openai/gpt-6-sol` — changed: is_open_weight
-- `openai/gpt-6-sol-pro` — changed: is_open_weight
-- `openai/gpt-6-sol-pro:batch` — changed: is_open_weight
-- `openai/gpt-6-sol:batch` — changed: is_open_weight
-- `openai/gpt-6.1-sol` — changed: is_open_weight, benchmarks
-- `openai/gpt-6.1-sol-pro` — changed: is_open_weight
-- `openai/gpt-6.1-sol-pro:batch` — changed: is_open_weight
-- `openai/gpt-6.1-sol:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-6.1-terra` — changed: is_open_weight
-- `openai/gpt-6.1-terra-pro` — changed: is_open_weight
-- `openai/gpt-6.1-terra-pro:batch` — changed: is_open_weight
-- `openai/gpt-6.1-terra:batch` — changed: is_open_weight
-- `openai/gpt-6.2-astra` — changed: is_open_weight
-- `openai/gpt-6.2-astra-pro` — changed: is_open_weight
-- `openai/gpt-6.2-astra-pro:batch` — changed: is_open_weight
-- `openai/gpt-6.2-astra:batch` — changed: is_open_weight
-- `openai/gpt-6.2-sol` — changed: is_open_weight
-- `openai/gpt-6.2-sol-pro` — changed: is_open_weight
-- `openai/gpt-6.2-sol-pro:batch` — changed: is_open_weight
-- `openai/gpt-6.2-sol:batch` — changed: is_open_weight
-- `openai/gpt-audio` — changed: is_open_weight
-- `openai/gpt-audio-mini` — changed: is_open_weight
-- `openai/gpt-chat-latest` — changed: is_open_weight
-- `openai/gpt-oss-120b` — changed: is_open_weight, benchmarks
-- `openai/gpt-oss-120b:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-oss-20b` — changed: is_open_weight, benchmarks
-- `openai/gpt-oss-20b:batch` — changed: is_open_weight, benchmarks
-- `openai/gpt-oss-safeguard-20b` — changed: is_open_weight
-- `openai/o3` — changed: is_open_weight, benchmarks
-- `openai/o3-pro` — changed: is_open_weight
-- `openai/o3:batch` — changed: is_open_weight, benchmarks
-- `openrouter/auto` — changed: is_open_weight
-- `openrouter/auto-beta` — changed: is_open_weight, supported_parameters
-- `openrouter/auto-code` — changed: is_open_weight, supported_parameters
-- `openrouter/bodybuilder` — changed: is_open_weight
-- `openrouter/free` — changed: is_open_weight
-- `openrouter/fusion` — changed: is_open_weight
-- `openrouter/pareto-code` — changed: is_open_weight
-- `particle-ai/particle-1` — changed: is_open_weight
-- `perceptron/perceptron-mk1` — changed: is_open_weight
-- `perceptron/perceptron-mk1.5` — changed: is_open_weight
-- `perplexity/sonar` — changed: is_open_weight
-- `perplexity/sonar-deep-research` — changed: is_open_weight
-- `perplexity/sonar-pro` — changed: is_open_weight
-- `perplexity/sonar-pro-search` — changed: is_open_weight
-- `perplexity/sonar-reasoning-pro` — changed: is_open_weight
-- `prism-ml/ternary-bonsai-2-27b` — changed: is_open_weight
-- `prism-ml/ternary-bonsai-2-9b` — changed: is_open_weight
-- `qwen/qwen-2.5-72b-instruct` — changed: is_open_weight
-- `qwen/qwen-2.5-coder-32b-instruct` — changed: is_open_weight
-- `qwen/qwen-plus` — changed: is_open_weight
-- `qwen/qwen2.5-vl-72b-instruct` — changed: is_open_weight
-- `qwen/qwen3-14b` — changed: is_open_weight
-- `qwen/qwen3-235b-a22b-2507` — changed: is_open_weight, benchmarks
-- `qwen/qwen3-30b-a3b` — changed: is_open_weight, benchmarks
-- `qwen/qwen3-30b-a3b-instruct-2507` — changed: is_open_weight, benchmarks
-- `qwen/qwen3-32b` — changed: is_open_weight, supported_parameters
-- `qwen/qwen3-coder` — changed: is_open_weight, benchmarks
-- `qwen/qwen3-coder-30b-a3b-instruct` — changed: is_open_weight, benchmarks
-- `qwen/qwen3-coder-flash` — changed: is_open_weight
-- `qwen/qwen3-coder-next` — changed: is_open_weight, benchmarks
-- `qwen/qwen3-next-80b-a3b-instruct` — changed: is_open_weight
-- `qwen/qwen3-vl-235b-a22b-instruct` — changed: is_open_weight
-- `qwen/qwen3-vl-30b-a3b-instruct` — changed: is_open_weight
-- `qwen/qwen3-vl-8b-instruct` — changed: is_open_weight
-- `qwen/qwen3.5-122b-a10b` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.5-27b` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.5-35b-a3b` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.5-397b-a17b` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.5-9b` — changed: is_open_weight
-- `qwen/qwen3.5-flash-02-23` — changed: is_open_weight
-- `qwen/qwen3.5-plus-02-15` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.5-plus-20260420` — changed: is_open_weight
-- `qwen/qwen3.6-27b` — changed: is_open_weight, pricing, top_provider
-- `qwen/qwen3.6-35b-a3b` — changed: is_open_weight, pricing
-- `qwen/qwen3.6-flash` — changed: is_open_weight
-- `qwen/qwen3.6-plus` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.7-flash` — changed: is_open_weight
-- `qwen/qwen3.7-max` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.7-plus` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.7-plus:batch` — changed: is_open_weight, benchmarks
-- `qwen/qwen3.8-2.4t-a95b` — changed: is_open_weight
-- `qwen/qwen3.8-27b` — changed: is_open_weight, supported_parameters
-- `qwen/qwen3.8-27b:batch` — changed: is_open_weight, supported_parameters
-- `qwen/qwen3.8-flash` — changed: is_open_weight
-- `qwen/qwen3.8-max-0902` — changed: is_open_weight
-- `qwen/qwen3.8-max-0902:batch` — changed: is_open_weight
-- `qwen/qwen3.8-max-prime` — changed: is_open_weight
-- `qwen/qwen3.8-omni-flash` — changed: is_open_weight
-- `qwen/qwen4-max` — changed: is_open_weight
-- `radixark/daisyrose-27b` — changed: is_open_weight
-- `reflection/beam-1.0-501b-a23b` — changed: is_open_weight, pricing, top_provider, benchmarks
-- `rekaai/reka-edge` — changed: is_open_weight
-- `rekaai/reka-flash-3` — changed: is_open_weight
-- `relace/relace-apply-3` — changed: is_open_weight
-- `relace/relace-search` — changed: is_open_weight
-- `ricursiveai/ripple-65b-preview` — changed: is_open_weight
-- `sakana/fugu-max` — changed: is_open_weight
-- `sakana/fugu-ultra` — changed: is_open_weight
-- `sakana/fugu-ultra-v2` — changed: is_open_weight
-- `sakana/sakana-namazu` — changed: is_open_weight, pricing
-- `sao10k/l3-lunaris-8b` — changed: is_open_weight
-- `scaledown/extract` — changed: is_open_weight
-- `scaledown/summarize` — changed: is_open_weight
-- `scaledown/toolcall:free` — changed: is_open_weight
-- `stepfun/step-3.7-flash` — changed: is_open_weight, benchmarks
-- `stepfun/step-5` — changed: hugging_face_id, is_open_weight, context_length, supported_parameters
-- `tencent/hy-mt2-1.8b` — changed: is_open_weight
-- `tencent/hy-mt2-30b-a3b` — changed: is_open_weight
-- `tencent/hy-mt2-7b` — changed: is_open_weight
-- `tencent/hy3` — changed: is_open_weight, benchmarks
-- `tencent/hy4` — changed: is_open_weight, benchmarks
-- `tencent/hy4-flash` — changed: is_open_weight, benchmarks
-- `tencent/hy4-preview` — changed: is_open_weight
-- `thedrummer/cydonia-24b-v4.1` — changed: is_open_weight
-- `thedrummer/skyfall-36b-v2` — changed: is_open_weight
-- `thedrummer/unslopnemo-12b` — changed: is_open_weight
-- `thinkingmachines/inkling` — changed: is_open_weight, benchmarks
-- `thinkingmachines/inkling-2-mini` — changed: is_open_weight
-- `thinkingmachines/inkling-2-small` — changed: is_open_weight
-- `thinkingmachines/inkling-small` — changed: is_open_weight
-- `thinkingmachines/inkling-small:batch` — changed: is_open_weight
-- `typesafe/jev-router` — changed: is_open_weight, supported_parameters
-- `undi95/remm-slerp-l2-13b` — changed: is_open_weight
-- `upstage/solar-mini-4-5` — changed: is_open_weight, name, description, benchmarks
-- `upstage/solar-pro-4-contributor` — changed: is_open_weight
-- `upstage/solar-pro4` — changed: is_open_weight, benchmarks
-- `writer/palmyra-x5` — changed: is_open_weight
-- `x-ai/grok-4.20` — changed: is_open_weight, benchmarks
-- `x-ai/grok-4.20-multi-agent` — changed: is_open_weight
-- `x-ai/grok-4.3` — changed: is_open_weight, benchmarks
-- `x-ai/grok-4.3:batch` — changed: is_open_weight, benchmarks
-- `x-ai/grok-4.5` — changed: is_open_weight, benchmarks
-- `x-ai/grok-4.6` — changed: is_open_weight, benchmarks
-- `x-ai/grok-4.6:batch` — changed: is_open_weight, benchmarks
-- `x-ai/grok-4.7` — changed: is_open_weight, benchmarks
-- `x-ai/grok-4.7:batch` — changed: is_open_weight, benchmarks
-- `xiaomi/mimo-v2.6-flash` — changed: is_open_weight, supported_parameters
-- `xiaomi/mimo-v2.6-flash-mopd` — changed: is_open_weight, supported_parameters
-- `xiaomi/mimo-v2.6-pro` — changed: is_open_weight, benchmarks
-- `xiaomi/mimo-v2.6-pro-ultraspeed` — changed: is_open_weight
-- `z-ai/glm-4.5` — changed: is_open_weight, benchmarks
-- `z-ai/glm-4.5-air` — changed: is_open_weight, benchmarks
-- `z-ai/glm-4.5v` — changed: is_open_weight
-- `z-ai/glm-4.6` — changed: is_open_weight, benchmarks
-- `z-ai/glm-4.6v` — changed: is_open_weight, benchmarks
-- `z-ai/glm-4.7` — changed: is_open_weight, benchmarks
-- `z-ai/glm-4.7-flash` — changed: is_open_weight, benchmarks
-- `z-ai/glm-5` — changed: is_open_weight, benchmarks
-- `z-ai/glm-5-turbo` — changed: is_open_weight, benchmarks
-- `z-ai/glm-5.1` — changed: is_open_weight, benchmarks
-- `z-ai/glm-5.2` — changed: is_open_weight, benchmarks
-- `z-ai/glm-5.3` — changed: is_open_weight, supported_parameters, benchmarks
-- `z-ai/glm-5.3-flash` — changed: is_open_weight, benchmarks
-- `z-ai/glm-5.3-flash:batch` — changed: is_open_weight, benchmarks
-- `z-ai/glm-5.3-flashx` — changed: is_open_weight
-- `z-ai/glm-5.3-flashx-legal` — changed: is_open_weight
-- `z-ai/glm-5.3-prime` — changed: is_open_weight
-- `z-ai/glm-5.3:batch` — changed: is_open_weight, supported_parameters, benchmarks
-- `z-ai/glm-5.4` — changed: is_open_weight
-- `z-ai/glm-5v-turbo` — changed: is_open_weight, benchmarks
+- `~deepseek/deepseek-pro-latest` — changed: pricing
+- `~deepseek/deepseek-v4-flash-latest` — changed: pricing, top_provider
+- `anthropic/claude-fable-5` — changed: benchmarks
+- `anthropic/claude-fable-5:batch` — changed: benchmarks
+- `anthropic/claude-fable-5.1` — changed: benchmarks
+- `anthropic/claude-fable-5.1:batch` — changed: benchmarks
+- `anthropic/claude-fable-5.2` — changed: benchmarks
+- `anthropic/claude-fable-5.2:batch` — changed: benchmarks
+- `anthropic/claude-haiku-4.5` — changed: benchmarks
+- `anthropic/claude-haiku-4.5:batch` — changed: benchmarks
+- `anthropic/claude-haiku-5.5` — changed: benchmarks
+- `anthropic/claude-haiku-5.5:batch` — changed: benchmarks
+- `anthropic/claude-opus-4.1` — changed: benchmarks
+- `anthropic/claude-opus-4.1:batch` — changed: benchmarks
+- `anthropic/claude-opus-4.5` — changed: benchmarks
+- `anthropic/claude-opus-4.5:batch` — changed: benchmarks
+- `anthropic/claude-opus-4.6` — changed: benchmarks
+- `anthropic/claude-opus-4.6:batch` — changed: benchmarks
+- `anthropic/claude-opus-4.8` — changed: benchmarks
+- `anthropic/claude-opus-4.8:batch` — changed: benchmarks
+- `anthropic/claude-opus-5` — changed: benchmarks
+- `anthropic/claude-opus-5:batch` — changed: benchmarks
+- `anthropic/claude-opus-5.5` — changed: benchmarks
+- `anthropic/claude-opus-5.5:batch` — changed: benchmarks
+- `anthropic/claude-sonnet-4.5` — changed: benchmarks
+- `anthropic/claude-sonnet-4.6` — changed: benchmarks
+- `anthropic/claude-sonnet-4.6:batch` — changed: benchmarks
+- `anthropic/claude-sonnet-5` — changed: benchmarks
+- `anthropic/claude-sonnet-5:batch` — changed: benchmarks
+- `anthropic/claude-sonnet-5.5` — changed: benchmarks
+- `anthropic/claude-sonnet-5.5:batch` — changed: benchmarks
+- `deepseek/deepseek-chat` — changed: benchmarks
+- `deepseek/deepseek-chat-v3.1` — changed: benchmarks
+- `deepseek/deepseek-r1-0528` — changed: benchmarks
+- `deepseek/deepseek-v3.1-terminus` — changed: benchmarks
+- `deepseek/deepseek-v3.2` — changed: pricing, benchmarks
+- `deepseek/deepseek-v3.2-exp` — changed: benchmarks
+- `deepseek/deepseek-v4-flash` — changed: supported_parameters, benchmarks
+- `deepseek/deepseek-v4-flash-0731` — changed: pricing, benchmarks
+- `deepseek/deepseek-v4-flash-0731:batch` — changed: benchmarks
+- `deepseek/deepseek-v4-pro` — changed: pricing, benchmarks
+- `deepseek/deepseek-v4-pro-0813` — changed: pricing
+- `deepseek/deepseek-v4.1-flash-1017` — changed: benchmarks
+- `deepseek/deepseek-v4.1-flash-1017:batch` — changed: benchmarks
+- `deepseek/deepseek-v4.1-flash-1017:tee` — changed: benchmarks
+- `google/gemini-2.5-flash-image` — changed: benchmarks
+- `google/gemini-3-flash-preview` — changed: benchmarks
+- `google/gemini-3-flash-preview:batch` — changed: benchmarks
+- `google/gemini-3.1-flash-lite-preview` — changed: benchmarks
+- `google/gemini-3.1-pro-preview` — changed: benchmarks
+- `google/gemini-3.1-pro-preview:batch` — changed: benchmarks
+- `google/gemini-3.5-flash` — changed: benchmarks
+- `google/gemini-3.5-flash:batch` — changed: benchmarks
+- `google/gemini-3.6-flash` — changed: benchmarks
+- `google/gemini-3.6-flash:batch` — changed: benchmarks
+- `google/gemini-3.7-flash` — changed: benchmarks
+- `google/gemini-3.7-flash:batch` — changed: benchmarks
+- `google/gemini-3.8-flash` — changed: benchmarks
+- `google/gemini-3.8-flash:batch` — changed: benchmarks
+- `google/gemini-4-argon` — changed: benchmarks
+- `google/gemini-4-argon:batch` — changed: benchmarks
+- `google/gemini-4-carbon` — changed: benchmarks
+- `google/gemini-4-carbon:batch` — changed: benchmarks
+- `google/gemini-4-hydrogen` — changed: benchmarks
+- `google/gemini-4-hydrogen:batch` — changed: benchmarks
+- `google/gemini-4-neon` — changed: benchmarks
+- `google/gemini-4-neon:batch` — changed: benchmarks
+- `google/gemma-4-26b-a4b-it` — changed: pricing
+- `inclusionai/ling-3.1-flash` — changed: pricing
+- `meta-llama/llama-4-maverick` — changed: benchmarks
+- `meta-llama/llama-4-scout` — changed: benchmarks
+- `meta/muse-ember` — changed: benchmarks
+- `meta/muse-glimmer-30b` — changed: pricing, top_provider, benchmarks
+- `meta/muse-glimmer-30b:batch` — changed: benchmarks
+- `meta/muse-spark-1.1` — changed: benchmarks
+- `meta/muse-spark-1.2` — changed: benchmarks
+- `meta/muse-spark-1.3` — changed: benchmarks
+- `meta/muse-spark-open` — changed: benchmarks
+- `meta/muse-wonder` — changed: benchmarks
+- `minimax/minimax-m2.5` — changed: benchmarks
+- `minimax/minimax-m2.7` — changed: benchmarks
+- `minimax/minimax-m3` — changed: benchmarks
+- `minimax/minimax-m3:batch` — changed: benchmarks
+- `minimax/minimax-m3.1-flash` — changed: pricing
+- `mistralai/codestral-2508` — changed: benchmarks
+- `mistralai/codestral-2508:batch` — changed: benchmarks
+- `mistralai/ministral-14b-2512` — changed: benchmarks
+- `mistralai/ministral-3b-2512` — changed: benchmarks
+- `mistralai/ministral-8b-2512` — changed: benchmarks
+- `mistralai/ministral-8b-2512:batch` — changed: benchmarks
+- `mistralai/mistral-large-2512` — changed: benchmarks
+- `mistralai/mistral-large-2512:batch` — changed: benchmarks
+- `mistralai/mistral-large-4-0` — changed: benchmarks
+- `mistralai/mistral-small-3.2-24b-instruct` — changed: benchmarks
+- `moonshotai/kimi-k2.5` — changed: benchmarks
+- `moonshotai/kimi-k2.6` — changed: benchmarks
+- `moonshotai/kimi-k2.7-code` — changed: benchmarks
+- `moonshotai/kimi-k3` — changed: benchmarks
+- `moonshotai/kimi-k3:batch` — changed: benchmarks
+- `moonshotai/kimi-k3.1-pro` — changed: benchmarks
+- `moonshotai/kimi-k3.1-pro:batch` — changed: benchmarks
+- `nvidia/nemotron-3-ultra-550b-a55b` — changed: benchmarks
+- `nvidia/nemotron-3-ultra-550b-a55b:free` — changed: benchmarks
+- `nvidia/nemotron-3.5-lightning` — changed: context_length
+- `nvidia/nemotron-3.5-super-vl` — changed: benchmarks
+- `nvidia/nemotron-3.5-super-vl:free` — changed: benchmarks
+- `openai/gpt-4.1` — changed: benchmarks
+- `openai/gpt-4.1-mini` — changed: benchmarks
+- `openai/gpt-4.1-mini:batch` — changed: benchmarks
+- `openai/gpt-4.1-nano` — changed: benchmarks
+- `openai/gpt-4.1:batch` — changed: benchmarks
+- `openai/gpt-4o` — changed: benchmarks
+- `openai/gpt-4o:batch` — changed: benchmarks
+- `openai/gpt-5` — changed: benchmarks
+- `openai/gpt-5-mini` — changed: benchmarks
+- `openai/gpt-5-mini:batch` — changed: benchmarks
+- `openai/gpt-5-nano` — changed: benchmarks
+- `openai/gpt-5-nano:batch` — changed: benchmarks
+- `openai/gpt-5:batch` — changed: benchmarks
+- `openai/gpt-5.1` — changed: benchmarks
+- `openai/gpt-5.1-codex` — changed: benchmarks
+- `openai/gpt-5.1-codex-mini` — changed: benchmarks
+- `openai/gpt-5.1:batch` — changed: benchmarks
+- `openai/gpt-5.2` — changed: benchmarks
+- `openai/gpt-5.2-codex` — changed: benchmarks
+- `openai/gpt-5.2:batch` — changed: benchmarks
+- `openai/gpt-5.3-codex` — changed: benchmarks
+- `openai/gpt-5.4` — changed: benchmarks
+- `openai/gpt-5.4:batch` — changed: benchmarks
+- `openai/gpt-5.5` — changed: benchmarks
+- `openai/gpt-5.5:batch` — changed: benchmarks
+- `openai/gpt-6.1-sol` — changed: benchmarks
+- `openai/gpt-6.1-sol:batch` — changed: benchmarks
+- `openai/gpt-oss-120b` — changed: benchmarks
+- `openai/gpt-oss-120b:batch` — changed: benchmarks
+- `openai/o3` — changed: benchmarks
+- `openai/o3:batch` — changed: benchmarks
+- `qwen/qwen3-235b-a22b-2507` — changed: benchmarks
+- `qwen/qwen3-30b-a3b` — changed: benchmarks
+- `qwen/qwen3-coder` — changed: benchmarks
+- `qwen/qwen3-coder-30b-a3b-instruct` — changed: benchmarks
+- `qwen/qwen3.5-397b-a17b` — changed: benchmarks
+- `qwen/qwen3.5-plus-02-15` — changed: benchmarks
+- `qwen/qwen3.6-35b-a3b` — changed: pricing
+- `qwen/qwen3.6-plus` — changed: benchmarks
+- `qwen/qwen3.7-max` — changed: benchmarks
+- `qwen/qwen3.7-plus` — changed: benchmarks
+- `qwen/qwen3.7-plus:batch` — changed: benchmarks
+- `reflection/beam-1.0-501b-a23b` — changed: pricing, top_provider, benchmarks
+- `ricursiveai/ripple-65b-preview` — changed: context_length, pricing, top_provider, supported_parameters
+- `stepfun/step-3.7-flash` — changed: benchmarks
+- `stepfun/step-5` — changed: top_provider
+- `tencent/hy3` — changed: pricing, benchmarks
+- `tencent/hy4` — changed: benchmarks
+- `tencent/hy4-flash` — changed: benchmarks
+- `tencent/hy4-preview` — changed: pricing
+- `thinkingmachines/inkling` — changed: benchmarks
+- `upstage/solar-mini-4-5` — changed: benchmarks
+- `upstage/solar-pro4` — changed: benchmarks
+- `x-ai/grok-4.20` — changed: benchmarks
+- `x-ai/grok-4.3` — changed: benchmarks
+- `x-ai/grok-4.3:batch` — changed: benchmarks
+- `x-ai/grok-4.5` — changed: benchmarks
+- `x-ai/grok-4.6` — changed: benchmarks
+- `x-ai/grok-4.6:batch` — changed: benchmarks
+- `x-ai/grok-4.7` — changed: benchmarks
+- `x-ai/grok-4.7:batch` — changed: benchmarks
+- `xiaomi/mimo-v2.6-pro` — changed: benchmarks
+- `z-ai/glm-4.5` — changed: benchmarks
+- `z-ai/glm-4.5-air` — changed: benchmarks
+- `z-ai/glm-4.6` — changed: benchmarks
+- `z-ai/glm-4.7` — changed: benchmarks
+- `z-ai/glm-4.7-flash` — changed: benchmarks
+- `z-ai/glm-5` — changed: benchmarks
+- `z-ai/glm-5-turbo` — changed: benchmarks
+- `z-ai/glm-5.1` — changed: benchmarks
+- `z-ai/glm-5.2` — changed: benchmarks
+- `z-ai/glm-5.3` — changed: benchmarks
+- `z-ai/glm-5.3-flash` — changed: benchmarks
+- `z-ai/glm-5.3-flash:batch` — changed: benchmarks
+- `z-ai/glm-5.3-flash:tee` — changed: benchmarks
+- `z-ai/glm-5.3:batch` — changed: benchmarks
+- `z-ai/glm-5.4` — changed: benchmarks
+- `z-ai/glm-5v-turbo` — changed: benchmarks
 
 ## v1.0.113 — 2026-12-02
 
