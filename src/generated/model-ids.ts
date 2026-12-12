@@ -293,6 +293,8 @@ export const MODEL_IDS = [
   "openai/gpt-6.2-sol-20261117",
   "openai/gpt-6.2-sol-pro-20261117",
   "openai/gpt-6.2-sol-pro-20261117",
+  "openai/gpt-6.3-astra-20261211",
+  "openai/gpt-6.3-astra-20261211",
   "openai/gpt-audio",
   "openai/gpt-audio-mini",
   "openai/gpt-chat-latest-20260505",
