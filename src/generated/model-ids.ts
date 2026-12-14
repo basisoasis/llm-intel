@@ -433,6 +433,7 @@ export const MODEL_IDS = [
   "z-ai/glm-5.2-20260616",
   "z-ai/glm-5.3-20260816",
   "z-ai/glm-5.3-20260816",
+  "z-ai/glm-5.3-20260816",
   "z-ai/glm-5.3-flash-20260826",
   "z-ai/glm-5.3-flash-20260826",
   "z-ai/glm-5.3-flash-20260826",
@@ -466,6 +467,7 @@ export const MODEL_IDS = [
   "~x-ai/grok-latest",
   "~z-ai/glm-flash-latest",
   "~z-ai/glm-flash-latest",
+  "~z-ai/glm-latest",
   "~z-ai/glm-latest"
 ] as const;
 
