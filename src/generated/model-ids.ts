@@ -409,6 +409,7 @@ export const MODEL_IDS = [
   "thinkingmachines/inkling-2-mini-20261120",
   "thinkingmachines/inkling-2-mini-20261120",
   "thinkingmachines/inkling-2-small-20261107",
+  "thinkingmachines/inkling-2-small-20261107",
   "thinkingmachines/inkling-20260715",
   "thinkingmachines/inkling-small-20260730",
   "thinkingmachines/inkling-small-20260730",
