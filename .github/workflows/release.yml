@@ -24,7 +24,7 @@ jobs:
           args: >-
             release
             --source=.
-            --github-token=env:GITHUB_TOKEN
+            --github-token=env://GITHUB_TOKEN
             --github-repo=${{ github.repository }}
           module: .dagger
           cloud-token: ${{ secrets.DAGGER_CLOUD_TOKEN }}
