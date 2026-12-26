@@ -31,16 +31,16 @@ jobs:
           ARGS=(
             sync
             --source=.
-            --r2-account-id=env:LLM_INTEL_R2_ACCOUNT_ID
-            --r2-access-key-id=env:LLM_INTEL_R2_ACCESS_KEY_ID
-            --r2-secret-access-key=env:LLM_INTEL_R2_SECRET_ACCESS_KEY
-            --r2-bucket=env:LLM_INTEL_R2_BUCKET
-            --github-token=env:GITHUB_TOKEN
+            --r2-account-id=env://LLM_INTEL_R2_ACCOUNT_ID
+            --r2-access-key-id=env://LLM_INTEL_R2_ACCESS_KEY_ID
+            --r2-secret-access-key=env://LLM_INTEL_R2_SECRET_ACCESS_KEY
+            --r2-bucket=env://LLM_INTEL_R2_BUCKET
+            --github-token=env://GITHUB_TOKEN
             --github-repo=${{ github.repository }}
             --github-actor=${{ github.actor }}
           )
           if [ -n "$LLM_INTEL_OPEN_ROUTER_API_KEY" ]; then
-            ARGS+=(--open-router-api-key=env:LLM_INTEL_OPEN_ROUTER_API_KEY)
+            ARGS+=(--open-router-api-key=env://LLM_INTEL_OPEN_ROUTER_API_KEY)
           fi
           echo "DAGGER_ARGS=${ARGS[*]}" >> $GITHUB_ENV
 

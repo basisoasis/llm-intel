@@ -180,12 +180,12 @@ your project and config. This file is safe to commit.
 ```bash
 doppler run -- dagger call sync \
   --source=. \
-  --open-router-api-key=env:LLM_INTEL_OPEN_ROUTER_API_KEY \
-  --r2-account-id=env:R2_ACCOUNT_ID \
-  --r2-access-key-id=env:R2_ACCESS_KEY_ID \
-  --r2-secret-access-key=env:R2_SECRET_ACCESS_KEY \
-  --r2-bucket=env:R2_BUCKET \
-  --github-token=env:GITHUB_TOKEN \
+  --open-router-api-key=env://LLM_INTEL_OPEN_ROUTER_API_KEY \
+  --r2-account-id=env://R2_ACCOUNT_ID \
+  --r2-access-key-id=env://R2_ACCESS_KEY_ID \
+  --r2-secret-access-key=env://R2_SECRET_ACCESS_KEY \
+  --r2-bucket=env://R2_BUCKET \
+  --github-token=env://GITHUB_TOKEN \
   --github-repo=your-org/llm-intel \
   --github-actor=your-username
 ```
@@ -194,7 +194,7 @@ doppler run -- dagger call sync \
 
 ```bash
 doppler run -- dagger call release \
-  --github-token=env:GITHUB_TOKEN \
+  --github-token=env://GITHUB_TOKEN \
   --github-repo=your-org/llm-intel
 ```
 
@@ -225,12 +225,12 @@ infisical run \
   --env=production \
   -- dagger call sync \
     --source=. \
-    --open-router-api-key=env:LLM_INTEL_OPEN_ROUTER_API_KEY \
-    --r2-account-id=env:R2_ACCOUNT_ID \
-    --r2-access-key-id=env:R2_ACCESS_KEY_ID \
-    --r2-secret-access-key=env:R2_SECRET_ACCESS_KEY \
-    --r2-bucket=env:R2_BUCKET \
-    --github-token=env:GITHUB_TOKEN \
+    --open-router-api-key=env://LLM_INTEL_OPEN_ROUTER_API_KEY \
+    --r2-account-id=env://R2_ACCOUNT_ID \
+    --r2-access-key-id=env://R2_ACCESS_KEY_ID \
+    --r2-secret-access-key=env://R2_SECRET_ACCESS_KEY \
+    --r2-bucket=env://R2_BUCKET \
+    --github-token=env://GITHUB_TOKEN \
     --github-repo=your-org/llm-intel \
     --github-actor=your-username
 ```
@@ -241,7 +241,7 @@ infisical run \
 infisical run \
   --env=production \
   -- dagger call release \
-    --github-token=env:GITHUB_TOKEN \
+    --github-token=env://GITHUB_TOKEN \
     --github-repo=your-org/llm-intel
 ```
 
