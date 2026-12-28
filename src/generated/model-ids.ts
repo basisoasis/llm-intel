@@ -166,6 +166,7 @@ export const MODEL_IDS = [
   "meta/muse-ember-1.1-20261208",
   "meta/muse-ember-20261109",
   "meta/muse-glimmer-1.5-20261218",
+  "meta/muse-glimmer-1.5-20261218",
   "meta/muse-glimmer-30b-20260810",
   "meta/muse-glimmer-30b-20260810",
   "meta/muse-spark-1.1-20260709",
