@@ -1,21 +1,13 @@
 # Changelog
 
-## v1.0.126 — 2027-01-01
+## v1.0.126 — 2027-01-02
 
 ### Added
 
-- **Z.ai: GLM 5.4 (TEE)** (`z-ai/glm-5.4:tee`)
-
-### Removed
-
-- **Microsoft: Phi 4** (`microsoft/phi-4`)
-- **Mistral: Codestral 2508** (`mistralai/codestral-2508`)
-- **Mistral: Codestral 2508 (batch)** (`mistralai/codestral-2508:batch`)
+- **River: River-1 Base** (`river/river-1-base`)
 
 ### Updated
 
-- `~z-ai/glm-latest:tee` — changed: alias_target, context_length, architecture, pricing, top_provider, supported_parameters
-- `amazon/ergo-1.0:batch` — changed: pricing
 - `anthropic/claude-fable-5` — changed: benchmarks
 - `anthropic/claude-fable-5:batch` — changed: benchmarks
 - `anthropic/claude-fable-5.1` — changed: benchmarks
@@ -50,15 +42,11 @@
 - `anthropic/claude-sonnet-5.6:batch` — changed: benchmarks
 - `baidu/ernie-5.5-flash-preview` — changed: benchmarks
 - `deepseek/deepseek-chat` — changed: benchmarks
-- `deepseek/deepseek-chat-v3.1` — changed: benchmarks
 - `deepseek/deepseek-r1-0528` — changed: benchmarks
-- `deepseek/deepseek-v3.1-terminus` — changed: benchmarks
-- `deepseek/deepseek-v3.2` — changed: supported_parameters, benchmarks
+- `deepseek/deepseek-v3.2` — changed: benchmarks
 - `deepseek/deepseek-v3.2-exp` — changed: benchmarks
 - `deepseek/deepseek-v3.2:tee` — changed: benchmarks
 - `deepseek/deepseek-v4-flash` — changed: benchmarks
-- `deepseek/deepseek-v4-flash-0731` — changed: benchmarks
-- `deepseek/deepseek-v4-flash-0731:batch` — changed: benchmarks
 - `deepseek/deepseek-v4-pro` — changed: benchmarks
 - `deepseek/deepseek-v4.1-flash` — changed: pricing
 - `deepseek/deepseek-v4.1-flash-1017` — changed: benchmarks
@@ -73,12 +61,12 @@
 - `google/gemini-3.1-pro-preview:batch` — changed: benchmarks
 - `google/gemini-3.5-flash` — changed: benchmarks
 - `google/gemini-3.5-flash:batch` — changed: benchmarks
-- `google/gemini-3.6-flash` — changed: benchmarks
-- `google/gemini-3.6-flash:batch` — changed: benchmarks
-- `google/gemini-3.7-flash` — changed: benchmarks
-- `google/gemini-3.7-flash:batch` — changed: benchmarks
-- `google/gemini-3.8-flash` — changed: benchmarks
-- `google/gemini-3.8-flash:batch` — changed: benchmarks
+- `google/gemini-3.6-flash` — changed: pricing, benchmarks
+- `google/gemini-3.6-flash:batch` — changed: pricing, benchmarks
+- `google/gemini-3.7-flash` — changed: pricing, benchmarks
+- `google/gemini-3.7-flash:batch` — changed: pricing, benchmarks
+- `google/gemini-3.8-flash` — changed: pricing, benchmarks
+- `google/gemini-3.8-flash:batch` — changed: pricing, benchmarks
 - `google/gemini-4-argon` — changed: benchmarks
 - `google/gemini-4-argon:batch` — changed: benchmarks
 - `google/gemini-4-carbon` — changed: benchmarks
@@ -93,10 +81,9 @@
 - `google/gemini-nano-banana-3:batch` — changed: benchmarks
 - `google/gemma-4-26b-a4b-it` — changed: pricing
 - `google/gemma-4-31b-it` — changed: pricing
-- `meta-llama/llama-3.1-8b-instruct` — changed: pricing, top_provider
 - `meta-llama/llama-4-maverick` — changed: benchmarks
 - `meta-llama/llama-4-scout` — changed: benchmarks
-- `meta/muse-ember` — changed: benchmarks
+- `meta/muse-ember-1.1` — changed: top_provider
 - `meta/muse-glimmer-1.5` — changed: benchmarks
 - `meta/muse-glimmer-1.5:tee` — changed: benchmarks
 - `meta/muse-glimmer-30b` — changed: benchmarks
@@ -110,16 +97,15 @@
 - `minimax/minimax-m2.7` — changed: benchmarks
 - `minimax/minimax-m3` — changed: benchmarks
 - `minimax/minimax-m3:batch` — changed: benchmarks
-- `mistralai/ministral-14b-2512` — changed: benchmarks
-- `mistralai/ministral-3b-2512` — changed: benchmarks
 - `mistralai/ministral-8b-2512` — changed: benchmarks
 - `mistralai/ministral-8b-2512:batch` — changed: benchmarks
-- `mistralai/mistral-5-flash` — changed: benchmarks
-- `mistralai/mistral-5-nano` — changed: benchmarks
-- `mistralai/mistral-large-2512` — changed: benchmarks
+- `mistralai/mistral-5-flash` — changed: pricing, benchmarks
+- `mistralai/mistral-5-nano` — changed: pricing, benchmarks
+- `mistralai/mistral-large-2512` — changed: pricing, top_provider, benchmarks
 - `mistralai/mistral-large-2512:batch` — changed: benchmarks
 - `mistralai/mistral-large-4-0` — changed: benchmarks
-- `mistralai/mistral-small-3.2-24b-instruct` — changed: benchmarks
+- `mistralai/mistral-medium-3-5` — changed: pricing
+- `mistralai/mistral-medium-3-5:batch` — changed: pricing
 - `moonshotai/kimi-k2.5` — changed: benchmarks
 - `moonshotai/kimi-k2.6` — changed: benchmarks
 - `moonshotai/kimi-k2.7-code` — changed: benchmarks
@@ -128,7 +114,7 @@
 - `moonshotai/kimi-k3.1-pro` — changed: benchmarks
 - `moonshotai/kimi-k3.1-pro:batch` — changed: benchmarks
 - `moonshotai/kimi-k3.1-pro:tee` — changed: benchmarks
-- `moonshotai/kimi-k3.2-flash` — changed: supported_parameters, benchmarks
+- `moonshotai/kimi-k3.2-flash` — changed: benchmarks
 - `nvidia/nemotron-3-ultra-550b-a55b` — changed: benchmarks
 - `nvidia/nemotron-3-ultra-550b-a55b:free` — changed: benchmarks
 - `nvidia/nemotron-3.5-super-vl` — changed: benchmarks
@@ -136,24 +122,19 @@
 - `openai/gpt-4.1` — changed: benchmarks
 - `openai/gpt-4.1-mini` — changed: benchmarks
 - `openai/gpt-4.1-mini:batch` — changed: benchmarks
-- `openai/gpt-4.1-nano` — changed: benchmarks
 - `openai/gpt-4.1:batch` — changed: benchmarks
 - `openai/gpt-4o` — changed: benchmarks
 - `openai/gpt-4o:batch` — changed: benchmarks
-- `openai/gpt-5` — changed: benchmarks
 - `openai/gpt-5-mini` — changed: benchmarks
-- `openai/gpt-5-nano` — changed: benchmarks
-- `openai/gpt-5.1` — changed: expiration_date, benchmarks
+- `openai/gpt-5.1` — changed: benchmarks
 - `openai/gpt-5.1-codex` — changed: benchmarks
 - `openai/gpt-5.1-codex-mini` — changed: benchmarks
-- `openai/gpt-5.1:batch` — changed: expiration_date, benchmarks
+- `openai/gpt-5.1:batch` — changed: benchmarks
 - `openai/gpt-5.2` — changed: benchmarks
 - `openai/gpt-5.2-codex` — changed: benchmarks
 - `openai/gpt-5.2:batch` — changed: benchmarks
-- `openai/gpt-5.3-codex` — changed: expiration_date, benchmarks
+- `openai/gpt-5.3-codex` — changed: benchmarks
 - `openai/gpt-5.4` — changed: benchmarks
-- `openai/gpt-5.4-nano` — changed: expiration_date
-- `openai/gpt-5.4-nano:batch` — changed: expiration_date
 - `openai/gpt-5.4:batch` — changed: benchmarks
 - `openai/gpt-5.5` — changed: benchmarks
 - `openai/gpt-5.5:batch` — changed: benchmarks
@@ -164,19 +145,16 @@
 - `openai/gpt-oss-120b` — changed: benchmarks
 - `openai/gpt-oss-120b:batch` — changed: benchmarks
 - `openai/gpt-oss-120b:tee` — changed: benchmarks
-- `qwen/qwen3-235b-a22b-2507` — changed: benchmarks
-- `qwen/qwen3-30b-a3b` — changed: benchmarks
+- `openai/gpt-oss-safeguard-20b` — changed: pricing, top_provider
 - `qwen/qwen3-coder` — changed: benchmarks
-- `qwen/qwen3.5-27b` — changed: pricing, top_provider
+- `qwen/qwen3-coder-30b-a3b-instruct` — changed: pricing, top_provider
 - `qwen/qwen3.5-397b-a17b` — changed: benchmarks
 - `qwen/qwen3.5-plus-02-15` — changed: benchmarks
-- `qwen/qwen3.6-27b` — changed: pricing, top_provider
 - `qwen/qwen3.6-plus` — changed: benchmarks
 - `qwen/qwen3.7-max` — changed: benchmarks
 - `qwen/qwen3.7-plus` — changed: benchmarks
 - `qwen/qwen3.7-plus:batch` — changed: benchmarks
-- `qwen/qwen4-35b-a3b` — changed: pricing, top_provider
-- `reflection/beam-1.0-501b-a23b` — changed: pricing, top_provider, benchmarks
+- `reflection/beam-1.0-501b-a23b` — changed: benchmarks
 - `stepfun/step-3.7-flash` — changed: benchmarks
 - `stepfun/step-5` — changed: benchmarks
 - `tencent/hy4` — changed: benchmarks
@@ -200,9 +178,8 @@
 - `z-ai/glm-4.5-air` — changed: benchmarks
 - `z-ai/glm-4.6` — changed: benchmarks
 - `z-ai/glm-4.7` — changed: benchmarks
-- `z-ai/glm-4.7-flash` — changed: benchmarks
 - `z-ai/glm-5` — changed: benchmarks
-- `z-ai/glm-5.1` — changed: benchmarks
+- `z-ai/glm-5.1` — changed: pricing, top_provider, benchmarks
 - `z-ai/glm-5.1:tee` — changed: benchmarks
 - `z-ai/glm-5.2` — changed: benchmarks
 - `z-ai/glm-5.3` — changed: benchmarks
@@ -213,6 +190,7 @@
 - `z-ai/glm-5.3:free` — changed: benchmarks
 - `z-ai/glm-5.3:tee` — changed: benchmarks
 - `z-ai/glm-5.4` — changed: benchmarks
+- `z-ai/glm-5.4:tee` — changed: benchmarks
 - `z-ai/glm-5v-turbo` — changed: benchmarks
 
 ## v1.0.125 — 2026-12-27

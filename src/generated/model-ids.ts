@@ -391,6 +391,7 @@ export const MODEL_IDS = [
   "relace/relace-apply-3",
   "relace/relace-search-20251208",
   "ricursiveai/ripple-65b-preview-20261104",
+  "river/river-1-base-20261231",
   "sakana/fugu-max-20260911",
   "sakana/fugu-ultra-20260615",
   "sakana/fugu-ultra-v2-20260911",
